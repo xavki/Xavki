@@ -46,6 +46,7 @@
 <strong>📅 TurnoControl</strong><br/>
 <sub>Calendario de turnos Android con OCR local · Kotlin · Compose · Room · 98 tests</sub><br/><br/>
 <a href="https://github.com/xavki/TurnoControl"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
+<a href="https://github.com/xavki/TurnoControl/releases/latest"><img src="https://img.shields.io/badge/DESCARGAR_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Descargar APK"/></a>
 </td>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/f778ba.png&text=Nexora" width="100%" alt="Nexora"/><br/>
@@ -60,6 +61,7 @@
 <strong>🏋️ GymFlow</strong><br/>
 <sub>Full-stack fitness: app Android offline-first + servidor Ktor/PostgreSQL + panel React</sub><br/><br/>
 <a href="https://github.com/xavki/GymFlow"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
+<a href="https://github.com/xavki/GymFlow/releases/latest"><img src="https://img.shields.io/badge/DESCARGAR_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Descargar APK"/></a>
 </td>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/7c3aed.png&text=Launchpad" width="100%" alt="Launchpad"/><br/>
