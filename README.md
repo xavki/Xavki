@@ -96,18 +96,18 @@
 <img src="https://streak-stats.demolab.com?user=xavki&theme=tokyonight&hide_border=true" alt="GitHub streak stats"/>
 </td>
 <td align="center" valign="top">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xavki&theme=tokyonight&hide_border=true&layout=normal&langs_count=6" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=xavki&theme=tokyonight&hide_border=true&layout=normal&langs_count=6" alt="Most used languages"/>
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=xavki&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+<img src="https://github-trophies.vercel.app/?username=xavki&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
 </div>
 
-### 🐍 Una serpiente comiéndose mi gráfico de contribuciones
+### 👾 Pac-Man comiéndose mis contribuciones
 
-<img src="https://raw.githubusercontent.com/xavki/xavki/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+<img src="https://perfila-lr.vercel.app/api/xavki.svg?game=pacman&theme=cyberpunk" alt="Pac-Man sobre el gráfico de contribuciones" width="100%"/>
 
 ---
 
