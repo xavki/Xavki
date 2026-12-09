@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://github.com/xavki"><img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://portafolio.xavki.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/xavi-martinez-dev"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:xavimb04@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
@@ -67,7 +67,7 @@
 <img src="https://dummyimage.com/420x160/0d1117/7c3aed.png&text=Launchpad" width="100%" alt="Launchpad"/><br/>
 <strong>🚀 Launchpad</strong><br/>
 <sub>Despliegue autoalojado con Docker, Caddy y HTTPS automático</sub><br/><br/>
-<img src="https://img.shields.io/badge/PRIVADO-lightgrey?style=for-the-badge" alt="Privado"/>
+<a href="https://github.com/xavki/launchpad-selfhosted"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
 </td>
 </tr>
 </table>
@@ -117,6 +117,6 @@
 
 ### 🤝 Hablemos
 
-[LinkedIn](https://www.linkedin.com/in/xavi-martinez-dev) · [Email](mailto:xavimb04@gmail.com) · [GitHub](https://github.com/xavki)
+[LinkedIn](https://www.linkedin.com/in/xavi-martinez-dev) · [Email](mailto:xavimb04@gmail.com) · [Portfolio](https://portafolio.xavki.dev/)
 
 </div>
