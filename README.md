@@ -80,7 +80,7 @@
 |---|---|---|---|
 | 🎮 Ecos del Abismo | Videojuego 2D de exploración y combate | TypeScript · Phaser | 🔒 Privado |
 | 🎬 AutoStudio | Generación automatizada de vídeo, TTS y subtítulos | Python · IA · FFmpeg | 🔒 Privado |
-| 🧠 AI Project Lab | Orquestador multiagente (Planner/Developer/Reviewer) para automatizar desarrollo de software | Python · MCP | 🔒 Privado |
+| 🧠 [AI Project Lab](https://github.com/xavki/ai-project-lab) | Cuatro agentes planifican, programan, revisan el código y comprueban su seguridad. Proyecto finalizado y archivado. | Python · MCP · Docker | [Ver repositorio](https://github.com/xavki/ai-project-lab) |
 | 🤖 Atlas | Asistente personal con voz, visión y memoria, multi-canal (Telegram/Discord) | Python · Whisper · PyQt6 | [Ver repo](https://github.com/xavki/Atlas) |
 | 🗓️ FocusFlow / DayPlan | Asistente de productividad que convierte objetivos en planes de acción | Next.js · Flutter · Supabase | [Código](https://github.com/xavki/focusflow) · [Demo](https://dayplan-murex.vercel.app) |
 
