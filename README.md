@@ -80,7 +80,7 @@
 |---|---|---|---|
 | 🎮 Ecos del Abismo | 2D exploration and combat video game | TypeScript · Phaser | 🔒 Private |
 | 🎬 AutoStudio | Automated video, TTS and subtitle generation | Python · AI · FFmpeg | 🔒 Private |
-| 🧠 [AI Project Lab](https://github.com/xavki/ai-project-lab) | Four agents plan, write, review the code and check its security. Finished and archived project. | Python · MCP · Docker | [View repository](https://github.com/xavki/ai-project-lab) |
+| 🧠 [AI Project Lab](https://github.com/xavki/ai-project-lab) | Four agents plan, write, review the code and check its security. Finished project. | Python · MCP · Docker | [View repository](https://github.com/xavki/ai-project-lab) |
 | 🤖 Atlas | Personal assistant with voice, vision and memory, multi-channel (Telegram/Discord) | Python · Whisper · PyQt6 | [View repo](https://github.com/xavki/Atlas) |
 | 🗓️ FocusFlow / DayPlan | Productivity assistant that turns goals into action plans | Next.js · Flutter · Supabase | [Code](https://github.com/xavki/focusflow) · [Demo](https://dayplan-murex.vercel.app) |
 
