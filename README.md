@@ -18,18 +18,18 @@
 
 ---
 
-## Sobre mí 😊
+## About me 😊
 
-- 🎓 **Técnico en Desarrollo de Aplicaciones Multiplataforma (DAM)**, ampliando estudios en la UOC
-- 💻 Desarrollo **aplicaciones completas de principio a fin**: móvil (Kotlin/Compose), backend (Ktor, Node, Python) y web (Next.js, TypeScript, React)
-- 🤖 Me apasionan los **agentes de IA** y la automatización de tareas
-- 🧪 Cuido el testing y el despliegue (Docker, CI/CD) tanto como el código
-- 🎯 Buscando mi primera oportunidad como **Full Stack / Junior Developer**, en Barcelona o en remoto
-- 📧 Contacto: [xavimb04@gmail.com](mailto:xavimb04@gmail.com)
+- 🎓 **Higher Technician in Multiplatform Application Development (DAM)**, continuing my studies at the UOC
+- 💻 I build **complete applications end to end**: mobile (Kotlin/Compose), backend (Ktor, Node, Python) and web (Next.js, TypeScript, React)
+- 🤖 I'm passionate about **AI agents** and task automation
+- 🧪 I care about testing and deployment (Docker, CI/CD) as much as the code
+- 🎯 Looking for my first opportunity as a **Full Stack / Junior Developer**, in Barcelona or remote
+- 📧 Contact: [xavimb04@gmail.com](mailto:xavimb04@gmail.com)
 
 ---
 
-## Tecnologías conocidas 🧰
+## Tech stack 🧰
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,ts,js,nextjs,react,python,postgres,firebase,supabase,nodejs,docker,git,github,githubactions,linux,vscode,idea,html,css&theme=dark&perline=10" alt="Tech stack icons"/>
@@ -37,55 +37,55 @@
 
 ---
 
-## Algunos proyectos 📂
+## Featured projects 📂
 
 <table align="center">
 <tr>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/58a6ff.png&text=TurnoControl" width="100%" alt="TurnoControl"/><br/>
 <strong>📅 TurnoControl</strong><br/>
-<sub>Calendario de turnos Android con OCR local · Kotlin · Compose · Room · 98 tests</sub><br/><br/>
-<a href="https://github.com/xavki/TurnoControl"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
-<a href="https://github.com/xavki/TurnoControl/releases/latest"><img src="https://img.shields.io/badge/DESCARGAR_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Descargar APK"/></a>
+<sub>Android shift calendar with on-device OCR · Kotlin · Compose · Room · 98 tests</sub><br/><br/>
+<a href="https://github.com/xavki/TurnoControl"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repo"/></a>
+<a href="https://github.com/xavki/TurnoControl/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
 </td>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/f778ba.png&text=Nexora" width="100%" alt="Nexora"/><br/>
 <strong>🧩 Nexora</strong><br/>
-<sub>Plataforma Full Stack con agentes IA, autenticación y Docker</sub><br/><br/>
-<img src="https://img.shields.io/badge/PRIVADO-lightgrey?style=for-the-badge" alt="Privado"/>
+<sub>Full Stack platform with AI agents, authentication and Docker</sub><br/><br/>
+<img src="https://img.shields.io/badge/PRIVATE-lightgrey?style=for-the-badge" alt="Private"/>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/ffa657.png&text=GymFlow" width="100%" alt="GymFlow"/><br/>
 <strong>🏋️ GymFlow</strong><br/>
-<sub>Full-stack fitness: app Android offline-first + servidor Ktor/PostgreSQL + panel React</sub><br/><br/>
-<a href="https://github.com/xavki/GymFlow"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
-<a href="https://github.com/xavki/GymFlow/releases/latest"><img src="https://img.shields.io/badge/DESCARGAR_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Descargar APK"/></a>
+<sub>Full-stack fitness: offline-first Android app + Ktor/PostgreSQL server + React dashboard</sub><br/><br/>
+<a href="https://github.com/xavki/GymFlow"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repo"/></a>
+<a href="https://github.com/xavki/GymFlow/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_APK-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
 </td>
 <td width="50%" align="center">
 <img src="https://dummyimage.com/420x160/0d1117/7c3aed.png&text=Launchpad" width="100%" alt="Launchpad"/><br/>
 <strong>🚀 Launchpad</strong><br/>
-<sub>Despliegue autoalojado con Docker, Caddy y HTTPS automático</sub><br/><br/>
-<a href="https://github.com/xavki/launchpad-selfhosted"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver repo"/></a>
+<sub>Self-hosted deployments with Docker, Caddy and automatic HTTPS</sub><br/><br/>
+<a href="https://github.com/xavki/launchpad-selfhosted"><img src="https://img.shields.io/badge/GITHUB-238636?style=for-the-badge&logo=github&logoColor=white" alt="View repo"/></a>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>🖼️ Miniaturas provisionales — se sustituirán por capturas reales de cada app.</sub></p>
+<p align="center"><sub>🖼️ Placeholder thumbnails — they will be replaced with real screenshots of each app.</sub></p>
 
-### Más proyectos
+### More projects
 
-| Proyecto | Descripción | Stack | Enlace |
+| Project | Description | Stack | Link |
 |---|---|---|---|
-| 🎮 Ecos del Abismo | Videojuego 2D de exploración y combate | TypeScript · Phaser | 🔒 Privado |
-| 🎬 AutoStudio | Generación automatizada de vídeo, TTS y subtítulos | Python · IA · FFmpeg | 🔒 Privado |
-| 🧠 [AI Project Lab](https://github.com/xavki/ai-project-lab) | Cuatro agentes planifican, programan, revisan el código y comprueban su seguridad. Proyecto finalizado y archivado. | Python · MCP · Docker | [Ver repositorio](https://github.com/xavki/ai-project-lab) |
-| 🤖 Atlas | Asistente personal con voz, visión y memoria, multi-canal (Telegram/Discord) | Python · Whisper · PyQt6 | [Ver repo](https://github.com/xavki/Atlas) |
-| 🗓️ FocusFlow / DayPlan | Asistente de productividad que convierte objetivos en planes de acción | Next.js · Flutter · Supabase | [Código](https://github.com/xavki/focusflow) · [Demo](https://dayplan-murex.vercel.app) |
+| 🎮 Ecos del Abismo | 2D exploration and combat video game | TypeScript · Phaser | 🔒 Private |
+| 🎬 AutoStudio | Automated video, TTS and subtitle generation | Python · AI · FFmpeg | 🔒 Private |
+| 🧠 [AI Project Lab](https://github.com/xavki/ai-project-lab) | Four agents plan, write, review the code and check its security. Finished and archived project. | Python · MCP · Docker | [View repository](https://github.com/xavki/ai-project-lab) |
+| 🤖 Atlas | Personal assistant with voice, vision and memory, multi-channel (Telegram/Discord) | Python · Whisper · PyQt6 | [View repo](https://github.com/xavki/Atlas) |
+| 🗓️ FocusFlow / DayPlan | Productivity assistant that turns goals into action plans | Next.js · Flutter · Supabase | [Code](https://github.com/xavki/focusflow) · [Demo](https://dayplan-murex.vercel.app) |
 
 <p align="center">
-  <a href="https://github.com/xavki?tab=repositories"><img src="https://img.shields.io/badge/VER_TODOS_LOS_REPOSITORIOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Todos los repositorios"/></a>
+  <a href="https://github.com/xavki?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
 </p>
 
 ---
@@ -107,15 +107,15 @@
 <img src="https://github-trophies.vercel.app/?username=xavki&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
 </div>
 
-### 👾 Pac-Man comiéndose mis contribuciones
+### 👾 Pac-Man eating my contributions
 
-<img src="https://perfila-lr.vercel.app/api/xavki.svg?game=pacman&theme=cyberpunk" alt="Pac-Man sobre el gráfico de contribuciones" width="100%"/>
+<img src="https://perfila-lr.vercel.app/api/xavki.svg?game=pacman&theme=cyberpunk" alt="Pac-Man on the contribution graph" width="100%"/>
 
 ---
 
 <div align="center">
 
-### 🤝 Hablemos
+### 🤝 Let's talk
 
 [LinkedIn](https://www.linkedin.com/in/xavi-martinez-dev) · [Email](mailto:xavimb04@gmail.com) · [Portfolio](https://portafolio.xavki.dev/)
 
